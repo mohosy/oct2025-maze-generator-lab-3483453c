@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maze Generator Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Maze Generator Lab</h1>
+    <p>Generate perfect mazes with DFS and solve them with BFS.</p>
+
+    <section class="controls">
+      <label>Rows
+        <input id="rows" type="number" min="8" max="50" value="22" />
+      </label>
+      <label>Cols
+        <input id="cols" type="number" min="8" max="60" value="32" />
+      </label>
+      <button id="generate">generate maze</button>
+      <button id="solve">solve path</button>
+      <button id="reset">clear path</button>
+    </section>
+
+    <canvas id="maze" width="960" height="560"></canvas>
+    <p id="status">Ready.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
